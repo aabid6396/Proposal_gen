@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Document Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Half: Chat -->
+        <div class="chat-side">
+            <div class="chat-header">
+                <h2>Chat</h2>
+                <button id="newChatBtn">New Chat</button>
+            </div>
+
+            <div class="messages" id="chatMessages"></div>
+
+            <div class="chat-input">
+                <textarea id="messageInput" placeholder="Type your message..." rows="1"></textarea>
+                <button id="sendBtn" onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+
+        <!-- Right Half: PDF -->
+        <div class="pdf-side">
+            <div class="pdf-header">
+                <h2>PDF Preview</h2>
+                <button id="downloadBtn" style="display:none;" onclick="downloadPDF()">Download</button>
+            </div>
+
+            <div class="pdf-area">
+                <div id="pdfPlaceholder" class="placeholder">
+                    <p>Your generated PDF will appear here.</p>
+                </div>
+                <iframe id="pdfViewer" style="display:none;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
